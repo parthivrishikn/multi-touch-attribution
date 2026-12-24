@@ -1,0 +1,563 @@
+path,total_conversions,total_null
+(Other) > (Other),0,1
+(Other) > Affiliates > Referral > (Other) > Affiliates > (Other) > Affiliates,0,1
+(Other) > Organic Search,0,1
+(Other) > Referral > (Other) > (Other),0,1
+Affiliates,0,961
+Affiliates > Affiliates,1,71
+Affiliates > Affiliates > Affiliates,0,27
+Affiliates > Affiliates > Affiliates > Affiliates,0,7
+Affiliates > Affiliates > Affiliates > Affiliates > Affiliates,0,4
+Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates,0,3
+Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates > Affiliates,0,1
+Affiliates > Affiliates > Affiliates > Affiliates > Organic Search > Organic Search > Organic Search > Referral > Organic Search > Referral > Referral > Referral,0,1
+Affiliates > Affiliates > Affiliates > Organic Search,0,1
+Affiliates > Affiliates > Affiliates > Referral,0,1
+Affiliates > Affiliates > Affiliates > Referral > Affiliates,0,1
+Affiliates > Affiliates > Organic Search,0,2
+Affiliates > Affiliates > Organic Search > Organic Search,0,2
+Affiliates > Affiliates > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Affiliates > Affiliates > Referral,0,4
+Affiliates > Affiliates > Referral > Affiliates,0,1
+Affiliates > Affiliates > Referral > Organic Search > Organic Search,0,1
+Affiliates > Affiliates > Referral > Referral,0,1
+Affiliates > Affiliates > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Organic Search > Referral,0,1
+Affiliates > Affiliates > Social,0,1
+Affiliates > Organic Search,0,5
+Affiliates > Organic Search > Affiliates > Affiliates > Affiliates,0,1
+Affiliates > Organic Search > Organic Search,0,1
+Affiliates > Referral,0,19
+Affiliates > Referral > Affiliates,0,1
+Affiliates > Referral > Affiliates > Affiliates,0,1
+Affiliates > Referral > Affiliates > Affiliates > Affiliates,0,1
+Affiliates > Referral > Affiliates > Organic Search,0,1
+Affiliates > Referral > Organic Search,0,1
+Affiliates > Referral > Organic Search > Referral > Organic Search > Organic Search > Organic Search,0,1
+Affiliates > Referral > Referral,0,5
+Affiliates > Referral > Referral > Referral > Referral,0,2
+Affiliates > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,0,1
+Affiliates > Social,0,1
+Direct,54,7937
+Direct > (Other) > (Other) > (Other),0,1
+Direct > Affiliates,0,13
+Direct > Affiliates > Affiliates,0,2
+Direct > Affiliates > Affiliates > Affiliates,0,1
+Direct > Affiliates > Affiliates > Organic Search,0,1
+Direct > Affiliates > Referral,0,3
+Direct > Affiliates > Referral > Referral > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Direct > Direct,35,773
+Direct > Direct > Affiliates,0,3
+Direct > Direct > Affiliates > Affiliates,0,2
+Direct > Direct > Affiliates > Affiliates > Affiliates > Affiliates,0,1
+Direct > Direct > Direct,19,227
+Direct > Direct > Direct > Direct,12,79
+Direct > Direct > Direct > Direct > Affiliates,0,1
+Direct > Direct > Direct > Direct > Direct,2,46
+Direct > Direct > Direct > Direct > Direct > Direct,4,25
+Direct > Direct > Direct > Direct > Direct > Direct > Direct,3,10
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,4,10
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,6,3
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,6,-1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,2
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,3
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,3
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,1,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,0
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Organic Search > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Social > Social > Social > Social > Social > Social > Social,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Organic Search > Organic Search,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Organic Search,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Organic Search > Organic Search > Organic Search,0,1
+Direct > Direct > Direct > Direct > Direct > Direct > Referral > Referral > Referral > Referral > Referral,0,1
+Direct > Direct > Direct > Direct > Direct > Paid Search > Paid Search,0,1
+Direct > Direct > Direct > Direct > Direct > Paid Search > Paid Search > Paid Search,1,0
+Direct > Direct > Direct > Direct > Direct > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,0,1
+Direct > Direct > Direct > Direct > Display > Display,0,3
+Direct > Direct > Direct > Direct > Display > Display > Display,0,1
+Direct > Direct > Direct > Direct > Organic Search,0,1
+Direct > Direct > Direct > Direct > Organic Search > Display > Display > Display > Display > Display > Display > Display > Display > Display > Display > Display > Display,1,0
+Direct > Direct > Direct > Direct > Organic Search > Organic Search,0,3
+Direct > Direct > Direct > Direct > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Direct > Direct > Direct > Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,0
+Direct > Direct > Direct > Direct > Paid Search > Organic Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Direct > Direct > Direct > Direct > Referral,1,4
+Direct > Direct > Direct > Direct > Referral > Referral,1,0
+Direct > Direct > Direct > Direct > Referral > Referral > Referral > Referral > Referral,0,1
+Direct > Direct > Direct > Direct > Referral > Referral > Referral > Referral > Referral > Referral,0,1
+Direct > Direct > Direct > Display > Display,0,2
+Direct > Direct > Direct > Display > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Direct > Direct > Direct > Organic Search,0,5
+Direct > Direct > Direct > Organic Search > Display > Organic Search > Organic Search > Organic Search > Organic Search,1,0
+Direct > Direct > Direct > Organic Search > Organic Search,0,1
+Direct > Direct > Direct > Organic Search > Organic Search > Organic Search,0,3
+Direct > Direct > Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Direct > Direct > Direct > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Direct > Direct > Direct > Referral,1,2
+Direct > Direct > Direct > Referral > Referral,1,2
+Direct > Direct > Direct > Referral > Referral > Referral > Referral,1,0
+Direct > Direct > Direct > Referral > Referral > Referral > Referral > Referral,0,1
+Direct > Direct > Direct > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Organic Search,1,0
+Direct > Direct > Direct > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Direct > Direct > Direct > Referral,1,0
+Direct > Direct > Display,0,1
+Direct > Direct > Organic Search,2,8
+Direct > Direct > Organic Search > Organic Search,0,3
+Direct > Direct > Organic Search > Organic Search > Organic Search,0,1
+Direct > Direct > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Direct > Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,0
+Direct > Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,0
+Direct > Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Referral,0,1
+Direct > Direct > Paid Search,0,1
+Direct > Direct > Paid Search > Display > Display > Display > Display > Display,0,1
+Direct > Direct > Paid Search > Organic Search,0,1
+Direct > Direct > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Direct > Direct > Referral,3,18
+Direct > Direct > Referral > Organic Search,1,0
+Direct > Direct > Referral > Paid Search,0,1
+Direct > Direct > Referral > Referral,2,8
+Direct > Direct > Referral > Referral > Referral,0,1
+Direct > Direct > Referral > Referral > Referral > Referral > Referral,2,2
+Direct > Direct > Referral > Referral > Referral > Referral > Referral > Referral,0,2
+Direct > Direct > Social,0,2
+Direct > Display,0,8
+Direct > Display > Display,0,1
+Direct > Display > Display > Display > Display,0,1
+Direct > Display > Display > Display > Display > Display > Display > Display > Display > Display > Display > Display,0,1
+Direct > Display > Organic Search > Organic Search,0,1
+Direct > Organic Search,3,146
+Direct > Organic Search > Affiliates,0,1
+Direct > Organic Search > Organic Search,1,22
+Direct > Organic Search > Organic Search > Organic Search,0,9
+Direct > Organic Search > Organic Search > Organic Search > Organic Search,0,3
+Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,2
+Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,4
+Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Referral,0,1
+Direct > Organic Search > Organic Search > Organic Search > Referral > Referral > Organic Search > Organic Search,0,1
+Direct > Organic Search > Organic Search > Paid Search,0,1
+Direct > Organic Search > Organic Search > Paid Search > Paid Search > Organic Search,0,1
+Direct > Organic Search > Paid Search,0,1
+Direct > Organic Search > Referral,2,0
+Direct > Organic Search > Referral > Referral,1,0
+Direct > Organic Search > Referral > Referral > Referral,1,0
+Direct > Organic Search > Social,1,0
+Direct > Organic Search > Social > Social > Organic Search,0,1
+Direct > Organic Search > Social > Social > Social,0,1
+Direct > Paid Search,0,8
+Direct > Paid Search > Organic Search,0,1
+Direct > Paid Search > Paid Search,1,1
+Direct > Paid Search > Paid Search > Paid Search,0,3
+Direct > Paid Search > Paid Search > Paid Search > Organic Search > Organic Search,0,1
+Direct > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Direct > Referral,7,97
+Direct > Referral > Affiliates > Referral,0,1
+Direct > Referral > Organic Search,0,7
+Direct > Referral > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Social > Social > Social > Social > Social > Social,0,1
+Direct > Referral > Referral,8,24
+Direct > Referral > Referral > Referral,3,12
+Direct > Referral > Referral > Referral > Display > Referral,0,1
+Direct > Referral > Referral > Referral > Organic Search,1,0
+Direct > Referral > Referral > Referral > Referral,1,7
+Direct > Referral > Referral > Referral > Referral > Organic Search,1,1
+Direct > Referral > Referral > Referral > Referral > Referral,1,3
+Direct > Referral > Referral > Referral > Referral > Referral > Referral,3,0
+Direct > Referral > Referral > Referral > Referral > Referral > Referral > Referral,1,0
+Direct > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,2,-1
+Direct > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Organic Search,0,1
+Direct > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Social > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Organic Search > Organic Search,1,0
+Direct > Social,0,27
+Direct > Social > Organic Search,0,1
+Direct > Social > Referral,0,1
+Direct > Social > Referral > Referral,0,2
+Direct > Social > Social,0,5
+Direct > Social > Social > Social,0,1
+Display,3,128
+Display > Display,2,13
+Display > Display > Display,0,4
+Display > Display > Display > Display,0,2
+Display > Display > Display > Display > Display,0,1
+Display > Display > Display > Display > Display > Display > Display > Display > Display,0,1
+Display > Display > Display > Display > Display > Display > Display > Display > Display > Display,0,1
+Display > Display > Display > Display > Display > Display > Display > Display > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Display > Display > Display > Display > Display > Paid Search > Paid Search,1,0
+Display > Display > Display > Organic Search,0,1
+Display > Display > Organic Search,0,1
+Display > Display > Organic Search > Organic Search,1,0
+Display > Display > Organic Search > Organic Search > Referral,1,0
+Display > Display > Referral > Referral > Referral,0,1
+Display > Organic Search,0,11
+Display > Organic Search > Display,0,1
+Display > Organic Search > Display > Organic Search,0,1
+Display > Organic Search > Organic Search,1,0
+Display > Organic Search > Organic Search > Organic Search,0,1
+Display > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Display > Organic Search > Referral,0,1
+Display > Organic Search > Referral > Referral > Referral > Referral > Referral > Referral,0,1
+Display > Paid Search,0,1
+Display > Referral,0,2
+Display > Referral > Display > Display,1,0
+Display > Referral > Referral,1,0
+Organic Search,103,23958
+Organic Search > (Other) > Paid Search,0,1
+Organic Search > Affiliates,0,26
+Organic Search > Affiliates > Affiliates,0,4
+Organic Search > Affiliates > Affiliates > Affiliates,0,1
+Organic Search > Affiliates > Affiliates > Organic Search,0,1
+Organic Search > Affiliates > Organic Search,0,2
+Organic Search > Affiliates > Organic Search > Referral > Organic Search > Organic Search,0,1
+Organic Search > Affiliates > Referral > Affiliates,0,2
+Organic Search > Affiliates > Social,0,1
+Organic Search > Direct,0,2
+Organic Search > Direct > Direct,0,1
+Organic Search > Direct > Direct > Direct,0,1
+Organic Search > Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,1
+Organic Search > Direct > Organic Search,0,1
+Organic Search > Display,2,51
+Organic Search > Display > Display,0,11
+Organic Search > Display > Display > Display,1,2
+Organic Search > Display > Display > Display > Display,0,2
+Organic Search > Display > Display > Display > Display > Display > Display > Display,0,1
+Organic Search > Display > Display > Display > Display > Display > Display > Display > Display,0,1
+Organic Search > Display > Display > Display > Organic Search > Display > Display > Organic Search > Display > Organic Search,0,1
+Organic Search > Display > Display > Organic Search,1,1
+Organic Search > Display > Display > Paid Search > Display,0,1
+Organic Search > Display > Organic Search,0,2
+Organic Search > Display > Organic Search > Display > Paid Search > Paid Search > Display > Paid Search > Display > Organic Search,0,1
+Organic Search > Display > Referral > Referral > Referral,0,1
+Organic Search > Organic Search,61,1981
+Organic Search > Organic Search > Affiliates,0,3
+Organic Search > Organic Search > Direct > Direct > Direct,0,1
+Organic Search > Organic Search > Display,2,5
+Organic Search > Organic Search > Display > Display,0,4
+Organic Search > Organic Search > Display > Display > Display,0,1
+Organic Search > Organic Search > Display > Display > Display > Display,0,1
+Organic Search > Organic Search > Display > Organic Search,0,1
+Organic Search > Organic Search > Display > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Display > Organic Search > Organic Search > Referral > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Display > Paid Search > Display > Display > Display,0,1
+Organic Search > Organic Search > Display > Social > Social > Social > Social > Social,0,1
+Organic Search > Organic Search > Organic Search,27,485
+Organic Search > Organic Search > Organic Search > Affiliates,0,1
+Organic Search > Organic Search > Organic Search > Direct,0,1
+Organic Search > Organic Search > Organic Search > Direct > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Display,1,1
+Organic Search > Organic Search > Organic Search > Organic Search,16,165
+Organic Search > Organic Search > Organic Search > Organic Search > Direct,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Display,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Display > Organic Search,1,0
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,8,88
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Display > Organic Search,1,0
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,4,36
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Affiliates > Affiliates > Affiliates,1,0
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,6,21
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Display > Display > Display > Display > Display > Display > Display > Display,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,3,11
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Direct > Direct > Direct > Direct > Direct,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,4,7
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,5
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,3,2
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,3
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,6
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,2
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,0
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Direct,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Direct > Direct > Direct > Direct > Direct > Direct,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Paid Search > Paid Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Referral > Organic Search > Display,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Social > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Referral > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Referral > Organic Search > Referral,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Referral > Referral,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Referral,1,0
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Referral > Referral > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Referral,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Referral > Organic Search > Organic Search > Referral > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Referral > Referral > Organic Search > Organic Search > Organic Search > Referral,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Social,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Paid Search,0,2
+Organic Search > Organic Search > Organic Search > Organic Search > Paid Search > Paid Search,0,2
+Organic Search > Organic Search > Organic Search > Organic Search > Paid Search > Paid Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Referral,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Referral > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Organic Search > Referral > Referral > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Paid Search,0,3
+Organic Search > Organic Search > Organic Search > Paid Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Paid Search > Paid Search > Paid Search,0,1
+Organic Search > Organic Search > Organic Search > Referral,0,4
+Organic Search > Organic Search > Organic Search > Referral > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Referral > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Paid Search > Organic Search > Organic Search,1,0
+Organic Search > Organic Search > Organic Search > Referral > Organic Search > Referral,0,1
+Organic Search > Organic Search > Organic Search > Referral > Organic Search > Referral > Referral > Referral,0,1
+Organic Search > Organic Search > Organic Search > Referral > Referral,1,1
+Organic Search > Organic Search > Organic Search > Referral > Referral > Referral,0,1
+Organic Search > Organic Search > Organic Search > Referral > Referral > Referral > Referral > Referral > Referral > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Social,0,1
+Organic Search > Organic Search > Organic Search > Social > Organic Search,0,1
+Organic Search > Organic Search > Organic Search > Social > Organic Search > Social > Social > Social,1,0
+Organic Search > Organic Search > Paid Search,0,7
+Organic Search > Organic Search > Paid Search > Organic Search,0,2
+Organic Search > Organic Search > Paid Search > Organic Search > Organic Search > Organic Search,0,2
+Organic Search > Organic Search > Paid Search > Paid Search,1,1
+Organic Search > Organic Search > Referral,1,14
+Organic Search > Organic Search > Referral > Organic Search,0,5
+Organic Search > Organic Search > Referral > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Referral > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Referral > Organic Search > Organic Search > Referral > Referral,0,1
+Organic Search > Organic Search > Referral > Organic Search > Referral > Organic Search > Organic Search,0,1
+Organic Search > Organic Search > Referral > Organic Search > Referral > Referral > Organic Search > Referral > Organic Search > Referral > Referral,0,1
+Organic Search > Organic Search > Referral > Paid Search > Organic Search > Referral,0,1
+Organic Search > Organic Search > Referral > Paid Search > Referral > Paid Search,0,1
+Organic Search > Organic Search > Referral > Referral,1,7
+Organic Search > Organic Search > Referral > Referral > Referral,0,2
+Organic Search > Organic Search > Referral > Referral > Referral > Organic Search,1,0
+Organic Search > Organic Search > Referral > Referral > Referral > Referral,0,1
+Organic Search > Organic Search > Referral > Referral > Referral > Referral > Referral,1,0
+Organic Search > Organic Search > Social,0,4
+Organic Search > Paid Search,2,70
+Organic Search > Paid Search > Display > Paid Search > Paid Search > Organic Search,0,1
+Organic Search > Paid Search > Organic Search,0,10
+Organic Search > Paid Search > Organic Search > Display > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Display > Display,0,1
+Organic Search > Paid Search > Organic Search > Organic Search,0,1
+Organic Search > Paid Search > Organic Search > Organic Search > Organic Search > Display,0,1
+Organic Search > Paid Search > Organic Search > Referral,0,1
+Organic Search > Paid Search > Paid Search,0,12
+Organic Search > Paid Search > Paid Search > Organic Search,0,1
+Organic Search > Paid Search > Paid Search > Organic Search > Organic Search,0,1
+Organic Search > Paid Search > Paid Search > Paid Search,0,4
+Organic Search > Paid Search > Paid Search > Paid Search > Organic Search,1,1
+Organic Search > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Organic Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Organic Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Organic Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Referral,4,132
+Organic Search > Referral > Affiliates,0,1
+Organic Search > Referral > Affiliates > Organic Search > Organic Search,0,1
+Organic Search > Referral > Organic Search,0,19
+Organic Search > Referral > Organic Search > Organic Search,1,2
+Organic Search > Referral > Organic Search > Organic Search > Organic Search,0,3
+Organic Search > Referral > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,0
+Organic Search > Referral > Organic Search > Organic Search > Paid Search > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Referral > Organic Search > Organic Search > Referral,0,1
+Organic Search > Referral > Organic Search > Referral,1,1
+Organic Search > Referral > Organic Search > Referral > Organic Search > Organic Search,0,1
+Organic Search > Referral > Referral,3,20
+Organic Search > Referral > Referral > Display > Referral,0,1
+Organic Search > Referral > Referral > Organic Search,0,2
+Organic Search > Referral > Referral > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,0
+Organic Search > Referral > Referral > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,0
+Organic Search > Referral > Referral > Organic Search > Referral > Display > Display,1,0
+Organic Search > Referral > Referral > Organic Search > Referral > Organic Search > Referral > Referral > Referral > Referral > Referral > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Referral > Referral > Referral,0,7
+Organic Search > Referral > Referral > Referral > Organic Search,0,1
+Organic Search > Referral > Referral > Referral > Organic Search > Referral,0,1
+Organic Search > Referral > Referral > Referral > Referral,3,0
+Organic Search > Referral > Referral > Referral > Referral > Organic Search,0,1
+Organic Search > Referral > Referral > Referral > Referral > Paid Search > Paid Search,1,0
+Organic Search > Referral > Referral > Referral > Referral > Referral,0,4
+Organic Search > Referral > Referral > Referral > Referral > Referral > Referral,0,1
+Organic Search > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,1,0
+Organic Search > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Organic Search > Referral > Referral,0,1
+Organic Search > Referral > Referral > Referral > Referral > Social > Social > Social,0,1
+Organic Search > Referral > Social > Referral,0,1
+Organic Search > Social,0,42
+Organic Search > Social > Organic Search,0,3
+Organic Search > Social > Organic Search > Organic Search > Organic Search,0,1
+Organic Search > Social > Organic Search > Social,0,1
+Organic Search > Social > Referral,0,1
+Organic Search > Social > Social,0,1
+Paid Search,19,1060
+Paid Search > Affiliates,0,1
+Paid Search > Direct,0,1
+Paid Search > Direct > Direct,0,1
+Paid Search > Display,0,9
+Paid Search > Display > Display,0,2
+Paid Search > Display > Display > Display > Display,0,1
+Paid Search > Display > Display > Display > Display > Display,1,0
+Paid Search > Display > Paid Search,0,2
+Paid Search > Organic Search,1,104
+Paid Search > Organic Search > Affiliates > Organic Search,0,1
+Paid Search > Organic Search > Organic Search,1,15
+Paid Search > Organic Search > Organic Search > Organic Search,1,5
+Paid Search > Organic Search > Organic Search > Organic Search > Organic Search,0,2
+Paid Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Paid Search > Organic Search > Organic Search > Organic Search > Paid Search > Organic Search,0,1
+Paid Search > Organic Search > Paid Search,0,7
+Paid Search > Organic Search > Paid Search > Organic Search,0,1
+Paid Search > Organic Search > Paid Search > Organic Search > Organic Search,0,1
+Paid Search > Paid Search,12,142
+Paid Search > Paid Search > Direct > Direct > Paid Search,0,1
+Paid Search > Paid Search > Display,0,1
+Paid Search > Paid Search > Display > Organic Search > Organic Search,0,1
+Paid Search > Paid Search > Organic Search,0,4
+Paid Search > Paid Search > Organic Search > Organic Search,0,1
+Paid Search > Paid Search > Organic Search > Organic Search > Display,0,1
+Paid Search > Paid Search > Organic Search > Organic Search > Organic Search,0,1
+Paid Search > Paid Search > Organic Search > Organic Search > Paid Search,0,1
+Paid Search > Paid Search > Organic Search > Paid Search > Organic Search > Organic Search > Paid Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,0
+Paid Search > Paid Search > Organic Search > Referral,0,1
+Paid Search > Paid Search > Organic Search > Social,0,1
+Paid Search > Paid Search > Paid Search,3,20
+Paid Search > Paid Search > Paid Search > Display,0,1
+Paid Search > Paid Search > Paid Search > Organic Search,0,3
+Paid Search > Paid Search > Paid Search > Paid Search,2,14
+Paid Search > Paid Search > Paid Search > Paid Search > Display,0,1
+Paid Search > Paid Search > Paid Search > Paid Search > Organic Search,0,1
+Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,3,4
+Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Organic Search > Organic Search,1,0
+Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,4
+Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,2
+Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search > Organic Search > Organic Search > Organic Search,0,1
+Paid Search > Paid Search > Paid Search > Referral > Referral > Referral,0,1
+Paid Search > Paid Search > Referral > Referral > Referral > Referral,1,0
+Paid Search > Referral,0,6
+Paid Search > Referral > Referral > Referral,1,0
+Paid Search > Social,0,1
+Referral,102,3730
+Referral > (Other) > Referral,0,1
+Referral > Affiliates,0,2
+Referral > Affiliates > Affiliates,0,1
+Referral > Affiliates > Referral > Referral,0,1
+Referral > Affiliates > Referral > Referral > Referral,0,1
+Referral > Direct,1,0
+Referral > Display,1,5
+Referral > Display > Display > Display,0,1
+Referral > Display > Display > Display > Display,0,2
+Referral > Display > Display > Organic Search > Organic Search > Display,0,1
+Referral > Display > Display > Referral > Referral > Referral > Referral,0,1
+Referral > Display > Referral > Display > Display > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,2,-1
+Referral > Display > Referral > Referral,0,2
+Referral > Organic Search,3,45
+Referral > Organic Search > Organic Search,2,10
+Referral > Organic Search > Organic Search > Organic Search,0,6
+Referral > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Referral > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,0
+Referral > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Display > Display > Display > Display > Display > Display > Display > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Referral > Organic Search > Organic Search > Referral,1,0
+Referral > Organic Search > Organic Search > Referral > Referral,1,0
+Referral > Organic Search > Referral,0,9
+Referral > Organic Search > Referral > Organic Search > Social > Social > Organic Search > Organic Search,0,1
+Referral > Organic Search > Referral > Referral,1,3
+Referral > Organic Search > Referral > Referral > Referral,1,0
+Referral > Organic Search > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,0,1
+Referral > Paid Search,0,3
+Referral > Paid Search > Paid Search,1,1
+Referral > Paid Search > Referral > Referral,1,0
+Referral > Referral,86,604
+Referral > Referral > Affiliates > Affiliates > Affiliates,0,1
+Referral > Referral > Affiliates > Affiliates > Social > Referral > Referral > Affiliates,0,1
+Referral > Referral > Direct > Direct > Direct,0,1
+Referral > Referral > Display,0,3
+Referral > Referral > Display > Display > Display,0,1
+Referral > Referral > Display > Display > Display > Display,0,1
+Referral > Referral > Display > Referral,0,2
+Referral > Referral > Organic Search,0,8
+Referral > Referral > Organic Search > Organic Search,0,3
+Referral > Referral > Organic Search > Organic Search > Organic Search,1,0
+Referral > Referral > Organic Search > Organic Search > Referral > Referral,1,0
+Referral > Referral > Organic Search > Referral,0,1
+Referral > Referral > Organic Search > Referral > Organic Search,0,1
+Referral > Referral > Paid Search,1,0
+Referral > Referral > Paid Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Paid Search > Paid Search > Paid Search > Display,0,1
+Referral > Referral > Paid Search > Paid Search > Organic Search,0,1
+Referral > Referral > Paid Search > Paid Search > Paid Search,0,1
+Referral > Referral > Paid Search > Referral,0,1
+Referral > Referral > Referral,49,213
+Referral > Referral > Referral > Display,1,3
+Referral > Referral > Referral > Display > Display > Display,1,0
+Referral > Referral > Referral > Organic Search,3,4
+Referral > Referral > Referral > Organic Search > Organic Search,0,1
+Referral > Referral > Referral > Organic Search > Organic Search > Organic Search,0,1
+Referral > Referral > Referral > Organic Search > Referral > Referral,0,1
+Referral > Referral > Referral > Paid Search,1,0
+Referral > Referral > Referral > Referral,35,87
+Referral > Referral > Referral > Referral > Organic Search > Organic Search,0,1
+Referral > Referral > Referral > Referral > Organic Search > Referral,0,1
+Referral > Referral > Referral > Referral > Referral,24,43
+Referral > Referral > Referral > Referral > Referral > Direct,0,1
+Referral > Referral > Referral > Referral > Referral > Referral,17,23
+Referral > Referral > Referral > Referral > Referral > Referral > Organic Search > Organic Search > Referral,1,0
+Referral > Referral > Referral > Referral > Referral > Referral > Referral,12,10
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Organic Search,0,1
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Paid Search > Organic Search > Referral > Display > Organic Search > Organic Search > Organic Search > Organic Search > Referral > Referral > Referral > Referral > Referral,1,0
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Organic Search > Referral > Referral > Referral,0,1
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,12,5
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Direct,0,1
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,2,7
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Organic Search > Referral,0,1
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,4,1
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,2,2
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,2,3
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,1,1
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,0,3
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,0,2
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,2,-1
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,1,0
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Direct > Direct,0,1
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,0,2
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Direct,0,1
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,0,1
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,0,1
+Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral > Referral,0,1
+Referral > Referral > Referral > Referral > Social > Referral > Referral > Referral,1,0
+Referral > Referral > Referral > Social > Social,0,1
+Referral > Social,0,7
+Referral > Social > Organic Search,0,1
+Referral > Social > Referral,0,3
+Referral > Social > Referral > Referral,0,1
+Referral > Social > Social,0,2
+Referral > Social > Social > Social > Referral,0,1
+Social,2,18394
+Social > Display,0,3
+Social > Organic Search,0,25
+Social > Organic Search > Organic Search,0,5
+Social > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,1
+Social > Organic Search > Organic Search > Social,0,1
+Social > Organic Search > Social,0,3
+Social > Organic Search > Social > Social,0,1
+Social > Paid Search,0,3
+Social > Paid Search > Paid Search > Paid Search > Paid Search,0,2
+Social > Paid Search > Social > Paid Search,0,1
+Social > Referral,0,7
+Social > Referral > Referral,0,1
+Social > Referral > Referral > Referral,0,1
+Social > Referral > Referral > Referral > Referral > Referral,0,1
+Social > Referral > Social,0,3
+Social > Social,0,520
+Social > Social > Affiliates,0,1
+Social > Social > Organic Search,0,6
+Social > Social > Organic Search > Organic Search > Organic Search,0,1
+Social > Social > Organic Search > Social > Social,0,1
+Social > Social > Paid Search > Paid Search > Paid Search > Paid Search > Paid Search,0,1
+Social > Social > Referral > Referral > Referral,1,0
+Social > Social > Social,3,113
+Social > Social > Social > Organic Search,0,2
+Social > Social > Social > Referral,0,2
+Social > Social > Social > Social,0,49
+Social > Social > Social > Social > Organic Search,0,1
+Social > Social > Social > Social > Referral > Referral > Referral > Referral > Referral > Referral,0,1
+Social > Social > Social > Social > Social,0,13
+Social > Social > Social > Social > Social > Social,0,13
+Social > Social > Social > Social > Social > Social > Social,0,4
+Social > Social > Social > Social > Social > Social > Social > Social,0,2
+Social > Social > Social > Social > Social > Social > Social > Social > Social > Social,0,2
+Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social,0,1
+Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social,0,1
+Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social,0,1
+Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social > Social,0,1
